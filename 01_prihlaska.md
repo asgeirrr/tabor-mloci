@@ -3,7 +3,7 @@ title: Přihláška
 permalink: /prihlaska/
 ---
 
-Na tábor můžete své děti přihlásit v [tomto formuláři](https://docs.google.com/forms/d/e/1FAIpQLScUPOYDG52SkNKBYHsjjvTkbtvCGRZIoNBoA7eRx2Faz7K7yQ/viewform?usp=publish-editor).
+Na tábor můžete své děti přihlásit v [tomto formuláři](https://docs.google.com/forms/d/e/1FAIpQLSdEsGlmjley-_rA9CE5Ljde-FzQVZZOeQ8RjFhoXbihSFaUjQ/viewform?usp=publish-editor).
 
 
 
@@ -13,14 +13,14 @@ Po vyplnění přihlášky pošlete prosím platbu za táborový poukaz na násl
 účet, nezapomeňte prosím na variabilní symbol, abychom mohli spárovat platbu.
 
 * Číslo účtu: **2501627820/2010** (Fio banka)
-* Částka: **6 500 Kč**
+* Částka: **6 800 Kč**
 * Variabilní symbol: **celé rodné číslo dítěte bez lomítka**
 
 Platební údaje pro platbu ze **Slovenska**:
 
 * IBAN: **CZ5620100000002501627820**
 * BIC/SWIFT: **FIOBCZPPXXX**
-* Částka: **6 500 Kč**
+* Částka: **6 800 Kč**
 * Variabilní symbol: **celé rodné číslo dítěte bez lomítka**
 
 Celou částku prosíme uhradit **do 30 dnů po přihlášení**, nejpozději pak do **1. května**,
