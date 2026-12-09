@@ -1,16 +1,16 @@
 ---
-title: Tábor s mloky 2026
+title: Tábor s mloky 2027
 permalink: /
 ---
 
 
-# Vikingové 2026
+# Piráti 2027
 
-Tábor v roce 2026 proběhne na stejném místě v termínu
-**od 11.7. do 24.7 2026**. Celková cena je **6 500 Kč**.
+Tábor v roce 2027 proběhne na stejném místě v termínu
+**od 10.7. do 24.7 2027**. Celková cena je **6 800 Kč**.
 
-Pod dohledem severských božstev se vypravíme se na putování
-po neprozkoumaných mořích a ostrovech.
+Budeme se plavit pod pirátskou vlajkou a pátrat po bájnem
+městě potopeném v hlubinách oceánu. 
 
 Můžete se těšit na zpívání s kytarou a zlepšování
 rukodělných, divadelních i zálesáckých dovedností.
@@ -19,6 +19,6 @@ rukodělných, divadelních i zálesáckých dovedností.
 Potštátu a vojenského újezdu Libavá.
 
 
-<a href="/assets/img/2026/00.jpg" >
-  <img class="" src="/assets/img/2026/00.jpg" />
+<a href="/assets/img/2027/00.jpg" >
+  <img class="" src="/assets/img/2027/00.jpg" />
 </a>
