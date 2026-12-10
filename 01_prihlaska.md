@@ -12,6 +12,7 @@ Na tábor můžete své děti přihlásit v [tomto formuláři](https://docs.goo
 Po vyplnění přihlášky pošlete prosím platbu za táborový poukaz na následující
 účet, nezapomeňte prosím na variabilní symbol, abychom mohli spárovat platbu.
 
+* Prosíme, neposílejte platbu dříve než **1. ledna 2027**.
 * Číslo účtu: **2501627820/2010** (Fio banka)
 * Částka: **6 800 Kč**
 * Variabilní symbol: **celé rodné číslo dítěte bez lomítka**
@@ -26,8 +27,6 @@ Platební údaje pro platbu ze **Slovenska**:
 Celou částku prosíme uhradit **do 30 dnů po přihlášení**, nejpozději pak do **1. května**,
 déle nemůžeme dítěti držet místo bez zaplacení a může se stát, že místo přepustíme náhradníkovi,
 který zaplatí.
-
-Prosíme, neposílejte platbu dříve než **1. ledna 2027**.
 
 **Pokud potřebujete na poukaz vystavit fakturu, protože vám ho například proplácí
 zaměstnavatel, kontaktujte nás prosím na
