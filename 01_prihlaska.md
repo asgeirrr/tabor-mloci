@@ -27,6 +27,8 @@ Celou částku prosíme uhradit **do 30 dnů po přihlášení**, nejpozději pa
 déle nemůžeme dítěti držet místo bez zaplacení a může se stát, že místo přepustíme náhradníkovi,
 který zaplatí.
 
+Prosíme, neposílejte platbu dříve než **1. ledna 2027**.
+
 **Pokud potřebujete na poukaz vystavit fakturu, protože vám ho například proplácí
 zaměstnavatel, kontaktujte nás prosím na
 <a href="mailto:info@tabor-mloci.cz">info@tabor-mloci.cz</a>.**
